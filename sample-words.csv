@@ -1,0 +1,12 @@
+﻿english,chinese
+zebra,斑马
+giraffe 长颈鹿
+kangaroo = 袋鼠
+panda	熊猫
+dolphin,海豚
+chocolate,巧克力
+"ice cream","冰淇淋"
+computer science,计算机科学
+# 下面演示中文在前的写法，App 会自动交换
+老虎,tiger
+苹果,apple

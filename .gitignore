@@ -1,0 +1,18 @@
+# build artifacts
+*.exe
+*.o
+*.obj
+*.out
+*.zip
+*.7z
+
+# editor / system
+.vscode/
+.idea/
+.vs/
+Thumbs.db
+.DS_Store
+
+# node
+node_modules/
+node.exe
